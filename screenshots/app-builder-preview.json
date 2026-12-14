@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "CyberGuard AI",
+      "hasCanvas": false,
+      "bodyTextLen": 1283,
+      "bodyTextHash": "b8dfe90302b10aac7972211413b8e0b7bd3b1b3c08b50c7f22a5ccdaf066f339",
+      "bodyTextPrefix": "CyberGuard AI Intrusion Detection System Overview Threat Detecti",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "CyberGuard AI",
+      "hasCanvas": false,
+      "bodyTextLen": 1060,
+      "bodyTextHash": "13c9ec6c1cbede7c4ec463171fdf933afaa7ca966d1d924886a8c197a1a2dffc",
+      "bodyTextPrefix": "CyberGuard AI Security Dashboard Real-time monitoring and threat",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
